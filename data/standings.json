@@ -15,10 +15,10 @@
       {
         "rank": 1,
         "team": "San Francisco 49ers",
-        "w": 6,
+        "w": 7,
         "l": 1,
         "col3": 0,
-        "col4": ".857",
+        "col4": ".875",
         "col5": "+26",
         "note": "Division Leader"
       },
@@ -26,9 +26,9 @@
         "rank": 2,
         "team": "Seattle Seahawks",
         "w": 2,
-        "l": 1,
+        "l": 2,
         "col3": 0,
-        "col4": ".667",
+        "col4": ".500",
         "col5": "+12",
         "note": ""
       },
