@@ -572,7 +572,7 @@
       "start_date": "2026-12-07",
       "end_date": "2026-12-13",
       "title": "Mid-Season Action & Regional Showcases (Dec 7 – 13)",
-      "is_past": false,
+      "is_past": true,
       "days": [
         {
           "date": "2026-12-07",
@@ -749,6 +749,53 @@
           "date": "2027-01-03",
           "name": "Sunday",
           "short": "Sun Jan 03"
+        }
+      ]
+    },
+    {
+      "num": 16,
+      "label": "Jan 4 – 10",
+      "dates": "Jan 4 – Jan 10, 2027",
+      "short_dates": "Jan 4 – 10",
+      "start_date": "2027-01-04",
+      "end_date": "2027-01-10",
+      "title": "Mid-Season Action & Regional Showcases (Jan 4 – 10)",
+      "is_past": false,
+      "days": [
+        {
+          "date": "2027-01-04",
+          "name": "Monday",
+          "short": "Mon Jan 04"
+        },
+        {
+          "date": "2027-01-05",
+          "name": "Tuesday",
+          "short": "Tue Jan 05"
+        },
+        {
+          "date": "2027-01-06",
+          "name": "Wednesday",
+          "short": "Wed Jan 06"
+        },
+        {
+          "date": "2027-01-07",
+          "name": "Thursday",
+          "short": "Thu Jan 07"
+        },
+        {
+          "date": "2027-01-08",
+          "name": "Friday",
+          "short": "Fri Jan 08"
+        },
+        {
+          "date": "2027-01-09",
+          "name": "Saturday",
+          "short": "Sat Jan 09"
+        },
+        {
+          "date": "2027-01-10",
+          "name": "Sunday",
+          "short": "Sun Jan 10"
         }
       ]
     }
@@ -5404,6 +5451,174 @@
         "icon": "🌙",
         "attire": "Layers recommended",
         "indoor": false
+      }
+    },
+    {
+      "id": "w16-01",
+      "week": 16,
+      "date": "2027-01-06",
+      "day_of_week": "Wednesday",
+      "time": "7:00 PM",
+      "sport": "Hockey",
+      "sport_icon": "🏒",
+      "league": "NHL",
+      "level": "Pro",
+      "home_team": "San Jose Sharks",
+      "away_team": "Dallas Stars",
+      "home_score": null,
+      "away_score": null,
+      "status": "upcoming",
+      "venue": "SAP Center",
+      "city": "San Jose",
+      "badge": "⭐ Pacific Division Clash: Dallas Stars vs Sharks",
+      "context_reason": "Hockey returns to SAP Center as San Jose's dynamic young core tests their chemistry against Dallas Stars.",
+      "insider_tips": "Diridon Station is right across Autumn Street from the arena — ride Caltrain or VTA Light Rail to skip parking. San Pedro Square Market is ideal for pregame dinner.",
+      "importance": "high",
+      "ticket_text": "Sharks Tickets",
+      "ticket_url": "https://www.nhl.com/sharks/tickets",
+      "recap_url": "https://www.espn.com/nhl/game/_/gameId/401893085/stars-sharks",
+      "result_summary": null,
+      "is_cambrian": false,
+      "is_south_bay": true,
+      "tags": [
+        "hockey",
+        "nhl",
+        "sharks",
+        "south bay",
+        "san jose"
+      ],
+      "weather": {
+        "temp": "68°F",
+        "cond": "Indoor Arena",
+        "icon": "🏟️",
+        "attire": "Comfortable indoor layers",
+        "indoor": true
+      }
+    },
+    {
+      "id": "w16-02",
+      "week": 16,
+      "date": "2027-01-07",
+      "day_of_week": "Thursday",
+      "time": "7:00 PM",
+      "sport": "Basketball",
+      "sport_icon": "🏀",
+      "league": "NBA",
+      "level": "Pro",
+      "home_team": "Golden State Warriors",
+      "away_team": "Detroit Pistons",
+      "home_score": null,
+      "away_score": null,
+      "status": "upcoming",
+      "venue": "Chase Center",
+      "city": "San Francisco",
+      "badge": "🏀 Warriors Hoops: Detroit Pistons at Warriors",
+      "context_reason": "Golden State Warriors host Detroit Pistons at Chase Center.",
+      "insider_tips": "Take Muni T-Third light rail directly to Chase Center.",
+      "importance": "high",
+      "ticket_text": "Warriors Tickets",
+      "ticket_url": "https://www.nba.com/warriors/tickets",
+      "recap_url": "https://www.espn.com/nba/game/_/gameId/401910288/pistons-warriors",
+      "result_summary": null,
+      "is_cambrian": false,
+      "is_south_bay": false,
+      "tags": [
+        "basketball",
+        "nba",
+        "warriors",
+        "chase center",
+        "san francisco"
+      ],
+      "weather": {
+        "temp": "68°F",
+        "cond": "Indoor Arena",
+        "icon": "🏟️",
+        "attire": "Comfortable indoor layers",
+        "indoor": true
+      }
+    },
+    {
+      "id": "w16-03",
+      "week": 16,
+      "date": "2027-01-08",
+      "day_of_week": "Friday",
+      "time": "7:00 PM",
+      "sport": "Hockey",
+      "sport_icon": "🏒",
+      "league": "NHL",
+      "level": "Pro",
+      "home_team": "San Jose Sharks",
+      "away_team": "Washington Capitals",
+      "home_score": null,
+      "away_score": null,
+      "status": "upcoming",
+      "venue": "SAP Center",
+      "city": "San Jose",
+      "badge": "⭐ Pacific Division Clash: Washington Capitals vs Sharks",
+      "context_reason": "Hockey returns to SAP Center as San Jose's dynamic young core tests their chemistry against Washington Capitals.",
+      "insider_tips": "Diridon Station is right across Autumn Street from the arena — ride Caltrain or VTA Light Rail to skip parking. San Pedro Square Market is ideal for pregame dinner.",
+      "importance": "high",
+      "ticket_text": "Sharks Tickets",
+      "ticket_url": "https://www.nhl.com/sharks/tickets",
+      "recap_url": "https://www.espn.com/nhl/game/_/gameId/401893100/capitals-sharks",
+      "result_summary": null,
+      "is_cambrian": false,
+      "is_south_bay": true,
+      "tags": [
+        "hockey",
+        "nhl",
+        "sharks",
+        "south bay",
+        "san jose"
+      ],
+      "weather": {
+        "temp": "68°F",
+        "cond": "Indoor Arena",
+        "icon": "🏟️",
+        "attire": "Comfortable indoor layers",
+        "indoor": true
+      }
+    },
+    {
+      "id": "w16-04",
+      "week": 16,
+      "date": "2027-01-09",
+      "day_of_week": "Saturday",
+      "time": "5:30 PM",
+      "sport": "Basketball",
+      "sport_icon": "🏀",
+      "league": "NBA",
+      "level": "Pro",
+      "home_team": "Golden State Warriors",
+      "away_team": "Chicago Bulls",
+      "home_score": null,
+      "away_score": null,
+      "status": "upcoming",
+      "venue": "Chase Center",
+      "city": "San Francisco",
+      "badge": "🏀 Warriors Hoops: Chicago Bulls at Warriors",
+      "context_reason": "Golden State Warriors host Chicago Bulls at Chase Center.",
+      "insider_tips": "Take Muni T-Third light rail directly to Chase Center.",
+      "importance": "high",
+      "ticket_text": "Warriors Tickets",
+      "ticket_url": "https://www.nba.com/warriors/tickets",
+      "recap_url": "https://www.espn.com/nba/game/_/gameId/401910302/bulls-warriors",
+      "result_summary": null,
+      "is_cambrian": false,
+      "is_south_bay": false,
+      "tags": [
+        "basketball",
+        "nba",
+        "warriors",
+        "chase center",
+        "san francisco"
+      ],
+      "weather": {
+        "temp": "68°F",
+        "cond": "Indoor Arena",
+        "icon": "🏟️",
+        "attire": "Comfortable indoor layers",
+        "indoor": true
       }
     }
   ]
