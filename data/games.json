@@ -619,7 +619,7 @@
       "start_date": "2026-12-14",
       "end_date": "2026-12-20",
       "title": "Mid-Season Action & Regional Showcases (Dec 14 – 20)",
-      "is_past": false,
+      "is_past": true,
       "days": [
         {
           "date": "2026-12-14",
@@ -796,6 +796,53 @@
           "date": "2027-01-10",
           "name": "Sunday",
           "short": "Sun Jan 10"
+        }
+      ]
+    },
+    {
+      "num": 17,
+      "label": "Jan 11 – 17",
+      "dates": "Jan 11 – Jan 17, 2027",
+      "short_dates": "Jan 11 – 17",
+      "start_date": "2027-01-11",
+      "end_date": "2027-01-17",
+      "title": "Mid-Season Action & Regional Showcases (Jan 11 – 17)",
+      "is_past": false,
+      "days": [
+        {
+          "date": "2027-01-11",
+          "name": "Monday",
+          "short": "Mon Jan 11"
+        },
+        {
+          "date": "2027-01-12",
+          "name": "Tuesday",
+          "short": "Tue Jan 12"
+        },
+        {
+          "date": "2027-01-13",
+          "name": "Wednesday",
+          "short": "Wed Jan 13"
+        },
+        {
+          "date": "2027-01-14",
+          "name": "Thursday",
+          "short": "Thu Jan 14"
+        },
+        {
+          "date": "2027-01-15",
+          "name": "Friday",
+          "short": "Fri Jan 15"
+        },
+        {
+          "date": "2027-01-16",
+          "name": "Saturday",
+          "short": "Sat Jan 16"
+        },
+        {
+          "date": "2027-01-17",
+          "name": "Sunday",
+          "short": "Sun Jan 17"
         }
       ]
     }
@@ -5603,6 +5650,48 @@
       "ticket_text": "Warriors Tickets",
       "ticket_url": "https://www.nba.com/warriors/tickets",
       "recap_url": "https://www.espn.com/nba/game/_/gameId/401910302/bulls-warriors",
+      "result_summary": null,
+      "is_cambrian": false,
+      "is_south_bay": false,
+      "tags": [
+        "basketball",
+        "nba",
+        "warriors",
+        "chase center",
+        "san francisco"
+      ],
+      "weather": {
+        "temp": "68°F",
+        "cond": "Indoor Arena",
+        "icon": "🏟️",
+        "attire": "Comfortable indoor layers",
+        "indoor": true
+      }
+    },
+    {
+      "id": "w17-01",
+      "week": 17,
+      "date": "2027-01-13",
+      "day_of_week": "Wednesday",
+      "time": "7:00 PM",
+      "sport": "Basketball",
+      "sport_icon": "🏀",
+      "league": "NBA",
+      "level": "Pro",
+      "home_team": "Golden State Warriors",
+      "away_team": "Charlotte Hornets",
+      "home_score": null,
+      "away_score": null,
+      "status": "upcoming",
+      "venue": "Chase Center",
+      "city": "San Francisco",
+      "badge": "🏀 Warriors Hoops: Charlotte Hornets at Warriors",
+      "context_reason": "Golden State Warriors host Charlotte Hornets at Chase Center.",
+      "insider_tips": "Take Muni T-Third light rail directly to Chase Center.",
+      "importance": "high",
+      "ticket_text": "Warriors Tickets",
+      "ticket_url": "https://www.nba.com/warriors/tickets",
+      "recap_url": "https://www.espn.com/nba/game/_/gameId/401910332/hornets-warriors",
       "result_summary": null,
       "is_cambrian": false,
       "is_south_bay": false,
