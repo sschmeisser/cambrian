@@ -666,7 +666,7 @@
       "start_date": "2026-12-21",
       "end_date": "2026-12-27",
       "title": "Mid-Season Action & Regional Showcases (Dec 21 – 27)",
-      "is_past": false,
+      "is_past": true,
       "days": [
         {
           "date": "2026-12-21",
@@ -843,6 +843,53 @@
           "date": "2027-01-17",
           "name": "Sunday",
           "short": "Sun Jan 17"
+        }
+      ]
+    },
+    {
+      "num": 18,
+      "label": "Jan 18 – 24",
+      "dates": "Jan 18 – Jan 24, 2027",
+      "short_dates": "Jan 18 – 24",
+      "start_date": "2027-01-18",
+      "end_date": "2027-01-24",
+      "title": "Mid-Season Action & Regional Showcases (Jan 18 – 24)",
+      "is_past": false,
+      "days": [
+        {
+          "date": "2027-01-18",
+          "name": "Monday",
+          "short": "Mon Jan 18"
+        },
+        {
+          "date": "2027-01-19",
+          "name": "Tuesday",
+          "short": "Tue Jan 19"
+        },
+        {
+          "date": "2027-01-20",
+          "name": "Wednesday",
+          "short": "Wed Jan 20"
+        },
+        {
+          "date": "2027-01-21",
+          "name": "Thursday",
+          "short": "Thu Jan 21"
+        },
+        {
+          "date": "2027-01-22",
+          "name": "Friday",
+          "short": "Fri Jan 22"
+        },
+        {
+          "date": "2027-01-23",
+          "name": "Saturday",
+          "short": "Sat Jan 23"
+        },
+        {
+          "date": "2027-01-24",
+          "name": "Sunday",
+          "short": "Sun Jan 24"
         }
       ]
     }
@@ -5260,9 +5307,9 @@
       "level": "Pro",
       "home_team": "Golden State Warriors",
       "away_team": "Minnesota Timberwolves",
-      "home_score": null,
-      "away_score": null,
-      "status": "upcoming",
+      "home_score": 105,
+      "away_score": 104,
+      "status": "final",
       "venue": "Chase Center",
       "city": "San Francisco",
       "badge": "🏀 Warriors Hoops: Minnesota Timberwolves at Warriors",
@@ -5272,7 +5319,7 @@
       "ticket_text": "Warriors Tickets",
       "ticket_url": "https://www.nba.com/warriors/tickets",
       "recap_url": "https://www.espn.com/nba/game/_/gameId/401910204/timberwolves-warriors",
-      "result_summary": null,
+      "result_summary": "Golden State Warriors secured a decisive 105-104 victory over Minnesota Timberwolves in front of an energetic crowd at Chase Center.",
       "is_cambrian": false,
       "is_south_bay": false,
       "tags": [
@@ -5692,6 +5739,132 @@
       "ticket_text": "Warriors Tickets",
       "ticket_url": "https://www.nba.com/warriors/tickets",
       "recap_url": "https://www.espn.com/nba/game/_/gameId/401910332/hornets-warriors",
+      "result_summary": null,
+      "is_cambrian": false,
+      "is_south_bay": false,
+      "tags": [
+        "basketball",
+        "nba",
+        "warriors",
+        "chase center",
+        "san francisco"
+      ],
+      "weather": {
+        "temp": "68°F",
+        "cond": "Indoor Arena",
+        "icon": "🏟️",
+        "attire": "Comfortable indoor layers",
+        "indoor": true
+      }
+    },
+    {
+      "id": "w18-01",
+      "week": 18,
+      "date": "2027-01-18",
+      "day_of_week": "Monday",
+      "time": "1:00 PM",
+      "sport": "Hockey",
+      "sport_icon": "🏒",
+      "league": "NHL",
+      "level": "Pro",
+      "home_team": "San Jose Sharks",
+      "away_team": "Utah Mammoth",
+      "home_score": null,
+      "away_score": null,
+      "status": "upcoming",
+      "venue": "SAP Center",
+      "city": "San Jose",
+      "badge": "⭐ Pacific Division Clash: Utah Mammoth vs Sharks",
+      "context_reason": "Hockey returns to SAP Center as San Jose's dynamic young core tests their chemistry against Utah Mammoth.",
+      "insider_tips": "Diridon Station is right across Autumn Street from the arena — ride Caltrain or VTA Light Rail to skip parking. San Pedro Square Market is ideal for pregame dinner.",
+      "importance": "high",
+      "ticket_text": "Sharks Tickets",
+      "ticket_url": "https://www.nhl.com/sharks/tickets",
+      "recap_url": "https://www.espn.com/nhl/game/_/gameId/401893173/mammoth-sharks",
+      "result_summary": null,
+      "is_cambrian": false,
+      "is_south_bay": true,
+      "tags": [
+        "hockey",
+        "nhl",
+        "sharks",
+        "south bay",
+        "san jose"
+      ],
+      "weather": {
+        "temp": "68°F",
+        "cond": "Indoor Arena",
+        "icon": "🏟️",
+        "attire": "Comfortable indoor layers",
+        "indoor": true
+      }
+    },
+    {
+      "id": "w18-02",
+      "week": 18,
+      "date": "2027-01-22",
+      "day_of_week": "Friday",
+      "time": "7:00 PM",
+      "sport": "Basketball",
+      "sport_icon": "🏀",
+      "league": "NBA",
+      "level": "Pro",
+      "home_team": "Golden State Warriors",
+      "away_team": "Milwaukee Bucks",
+      "home_score": null,
+      "away_score": null,
+      "status": "upcoming",
+      "venue": "Chase Center",
+      "city": "San Francisco",
+      "badge": "🏀 Warriors Hoops: Milwaukee Bucks at Warriors",
+      "context_reason": "Golden State Warriors host Milwaukee Bucks at Chase Center.",
+      "insider_tips": "Take Muni T-Third light rail directly to Chase Center.",
+      "importance": "high",
+      "ticket_text": "Warriors Tickets",
+      "ticket_url": "https://www.nba.com/warriors/tickets",
+      "recap_url": "https://www.espn.com/nba/game/_/gameId/401910397/bucks-warriors",
+      "result_summary": null,
+      "is_cambrian": false,
+      "is_south_bay": false,
+      "tags": [
+        "basketball",
+        "nba",
+        "warriors",
+        "chase center",
+        "san francisco"
+      ],
+      "weather": {
+        "temp": "68°F",
+        "cond": "Indoor Arena",
+        "icon": "🏟️",
+        "attire": "Comfortable indoor layers",
+        "indoor": true
+      }
+    },
+    {
+      "id": "w18-03",
+      "week": 18,
+      "date": "2027-01-24",
+      "day_of_week": "Sunday",
+      "time": "5:30 PM",
+      "sport": "Basketball",
+      "sport_icon": "🏀",
+      "league": "NBA",
+      "level": "Pro",
+      "home_team": "Golden State Warriors",
+      "away_team": "Oklahoma City Thunder",
+      "home_score": null,
+      "away_score": null,
+      "status": "upcoming",
+      "venue": "Chase Center",
+      "city": "San Francisco",
+      "badge": "🏀 Warriors Hoops: Oklahoma City Thunder at Warriors",
+      "context_reason": "Golden State Warriors host Oklahoma City Thunder at Chase Center.",
+      "insider_tips": "Take Muni T-Third light rail directly to Chase Center.",
+      "importance": "high",
+      "ticket_text": "Warriors Tickets",
+      "ticket_url": "https://www.nba.com/warriors/tickets",
+      "recap_url": "https://www.espn.com/nba/game/_/gameId/401910412/thunder-warriors",
       "result_summary": null,
       "is_cambrian": false,
       "is_south_bay": false,
